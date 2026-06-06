@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Calculador de power stance DS2</title>
+    <meta charset="UTF-8">
+    <meta name="description" content="Aqui está a descrição da página." />
+    <meta name="keywords" content="" />
+    <link rel="icon" type="image/x-icon" href="https://darksouls2.wiki.fextralife.com/file/Dark-Souls-2/icon-strength.png">
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+
+
+</head>
+
+<body>
+
+    <div>
+
+        <div class =hh>
+            <h2>Calculadora de power stance DS2</h2>
+        </div>
+
+        <hr class>
+        <p >Abaixo vamos calcula quanto voce precisa pra usar duas armas em power stance </p>
+        <code>o resultado deve-se ser arrendondado para baixo caso o resultado seja um numero quebrado</code>
+        <form  method="post">
+
+            <div class="forma">
+            <div class="">
+
+                <h1>arma 1</h1>
+
+                <label for="str1" class="form-label"><img src="https://darksouls2.wiki.fextralife.com/file/Dark-Souls-2/icon-strength.png" alt="">força:</label>
+                <input type="number" class="form-control" id="str1" name="base" placeholder="" value="10" required>
+              
+                <label for="dex1" class="form-label"><img src="https://darksouls2.wiki.fextralife.com/file/Dark-Souls-2/icon-dexterity.png" alt="">destreza:</label>
+                <input type="number" class="form-control" id="dex1" name="autura" placeholder="" value="7" required>
+              </div>
+
+              <div>
+                 <h1>arma 2</h1>
+
+                <label for="str2" class="form-label"><img src="https://darksouls2.wiki.fextralife.com/file/Dark-Souls-2/icon-strength.png" alt="">força:</label>
+                <input type="number" class="form-control" id="str2"  placeholder="" value="10" required>
+              
+                <label for="dex2" class="form-label"><img src="https://darksouls2.wiki.fextralife.com/file/Dark-Souls-2/icon-dexterity.png" alt="">destreza:</label>
+                <input type="number" class="form-control" id="dex2" name="autura" placeholder="" value="7" required>
+              </div>
+</div>
+            <div>
+                <input type="submit" class="w" id="btnCalc" value="Calcular" />
+            </div>
+
+        </form>
+
+        <div class>
+            <h3 id="resultado1"></h3>
+            <h3 id="resultado2"></h3>
+        </div>
+    </div>
+
+</body>
+
+</html>
